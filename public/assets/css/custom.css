@@ -1,0 +1,111 @@
+.page_btn
+{
+    background-color:#0E2242;
+    color:#fff;
+
+}
+.page_btn:hover{
+    background-color: #08273B;
+    color:#fff;
+}
+.deletebtn{
+    color:#ff0000;
+}
+.camerabtn{
+    color:green;
+}
+.print{
+    color:darkorange;
+}
+
+.header-navbar{
+
+}
+
+/* zoom image */
+#imageZoom {
+    width: 460px;
+    height: 650px;
+    position: relative;
+}
+
+#imageZoom img {
+
+
+    object-position: 0 0;
+}
+
+#imageZoom::after {
+    display: var(--display);
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    background-image: var(--url);
+    background-size: 200%;
+    background-position: var(--zoom-x) var(--zoom-y);
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: none; /* Prevent interference with clicking */
+}
+
+.icon-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* spacing between items */
+  }
+
+  .icon-divider > div {
+    padding: 0 10px;
+    position: relative;
+  }
+
+  .icon-divider > div:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 20%;
+    height: 60%;
+    width: 1px;
+    background-color: #ccc; /* light gray divider */
+  }
+.rounded-button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Makes it a circle */
+    text-align: center;
+    padding: 0;
+    line-height: 40px;
+    background-color: #e0e0d1;
+    color: black;
+    border: none;
+    margin-top: 25px;
+}
+
+.selectable-card {
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.selectable-card.selected {
+    border-color: #0d6efd; /* Bootstrap Primary */
+    background-color: #e9f2ff;
+}
+
+/* web site */
+
+.vehicle-card {
+  cursor: pointer;
+  transition: border 0.3s, background 0.3s;
+}
+.vehicle-card.selected {
+  border: 2px solid #000;
+  background-color: #f5f5f5;
+}
+.vehicle-card.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
